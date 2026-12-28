@@ -339,6 +339,18 @@ table {
       <a href="mailto:zhur26@stu.pku.edu.cn" target="_blank"><i class="fa fa-envelope" aria-hidden="true"></i></a>
     </div>
   </li>
+
+  <li>
+    <div class="imgWrap">
+      <img src="{{site.baseurl}}/assets/img/team/chuyu.jpg" alt="Chuyu Qiao">
+    </div>
+    <div class="content">
+      <h4>Chuyu Qiao (乔楚喻)</h4>
+      <p class="text-muted" style="font-size:90%;line-height: 1em;">PhD student</p>
+      <p style="font-size:90%">BSc, Bioinformatics, Peking University</p>
+      <a href="mailto:chuyu_qiao2022@stu.pku.edu.cn" target="_blank"><i class="fa fa-envelope" aria-hidden="true"></i></a>
+    </div>
+  </li>
   
 </ul>
 
